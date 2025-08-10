@@ -179,7 +179,7 @@
         "historico_paginas/pagina_1.png",
         "historico_paginas/pagina_2.png",
         "historico_paginas/pagina_3.png",
-        "historico_paginas/pagina_4.png"
+        "historico_paginas/pagina_4.png" // nova imagem enviada
     ];
     let zoomLevel = 1;
 
@@ -235,14 +235,15 @@
     btnPrev.addEventListener("click", voltarPagina);
     btnNext.addEventListener("click", avancarPagina);
 
-    // Download do novo PDF enviado
+    // Download PDF
     document.getElementById("download-pdf").addEventListener("click", () => {
         const link = document.createElement("a");
-        link.href = "Historico Escolar.pdf"; // novo arquivo
+        link.href = "Historico Escolar.pdf";
         link.download = "Historico Escolar.pdf";
         link.click();
     });
 
+    // Download XML
     document.getElementById("download-xml").addEventListener("click", () => {
         const xmlContent = `<dados><exemplo>XML</exemplo></dados>`;
         const blob = new Blob([xmlContent], { type: "text/xml" });
@@ -259,6 +260,7 @@
 
 </body>
 </html>
+
 
 
 
